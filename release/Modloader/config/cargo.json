@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "capacity_base": 0,
+  "default_part_cells": 1.0,
+  "part_cells": {"MDL_COMBRIDGE_01": 100.0, "MDL_FERMA2X2_01": 0.2, "MDL_FERMA2X1_01": 0.1, "MDL_HARD2X2_01": 0.3, "MDL_HARD2X1_01": 0.15},
+  "overload_floor": 0.05,
+  "apply_overload": true,
+  "split_repair_parts": true,
+  "insert_test_part": "",
+  "verbose_logging": false
+}
